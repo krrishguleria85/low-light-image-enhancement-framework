@@ -1,4 +1,20 @@
 # Low-Light Image Enhancement Framework Using Stable Diffusion
+<p align="center">
+  <img src="assets/comparison.png" width="100%" alt="Comparison of enhancement methods">
+</p>
+<p align="center"><i>Low-light input → Stable Diffusion only → Classical (final) → Classical + SD → Ground truth</i></p>
+
+### Highlights
+- 📈 **PSNR 7.77 → 16.25 dB** and **SSIM 0.19 → 0.68** on the LOL benchmark (15 test images)
+- ⚡ Under **1 second** per image (classical stage)
+- 🔬 Showed that pretrained Stable Diffusion **hallucinates details** and lowers accuracy
+- 🖥️ Streamlit web app · runs on a 4 GB GTX 1650 · 12 automated tests
+
+## Pipeline
+<p align="center"><img src="assets/pipeline.png" width="90%" alt="Two-stage pipeline"></p>
+
+## Web App
+<p align="center"><img src="assets/app_screenshot.png" width="90%" alt="Streamlit app"></p>
 
 ## Project Overview
 
@@ -81,6 +97,9 @@ dataset/
         ├── low/
         └── high/
 ```
+The dataset is **not included** in this repository. Download it from Kaggle:
+https://www.kaggle.com/datasets/soumikrakshit/lol-dataset
+and extract it so the folders are `dataset/lol_dataset/eval15/` and `dataset/lol_dataset/our485/`.
 
 ---
 ## Project Structure
