@@ -40,7 +40,7 @@ The application is built using Python, PyTorch, Hugging Face Diffusers, OpenCV a
 
 ---
 ## Results (LOL eval15, 15 images)
-
+<p align="center"><img src="assets/results_chart.png" width="85%" alt="Results chart"></p>
 PSNR and SSIM are measured against the ground-truth `high/` images (higher is better).
 
 | Method | PSNR (dB) | SSIM | Time / image (s)* |
