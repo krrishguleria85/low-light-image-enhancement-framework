@@ -15,6 +15,14 @@
 
 ## Web App
 <p align="center"><img src="assets/app_screenshot.png" width="90%" alt="Streamlit app"></p>
+### Demo: classical enhancement (under 1 s)
+
+https://github.com/user-attachments/assets/2b3fcaa5-d869-4d51-b2b3-012b06f6d5f7
+
+### Demo: with Stable Diffusion refinement (~40 s, lower accuracy)
+
+https://github.com/user-attachments/assets/311df470-c5b2-420b-9836-1c32ac8915cd
+
 
 ## Project Overview
 
