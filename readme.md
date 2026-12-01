@@ -59,7 +59,6 @@ PSNR and SSIM are measured against the ground-truth `high/` images (higher is be
 | Stable Diffusion only (first version, strength 0.22) | 7.76 | 0.1682 | 61.65 |
 | Classical v1 + Stable Diffusion (strength 0.3) | 15.24 | 0.4730 | 88.82 |
 
-\* Measured on an NVIDIA GTX 1650 (4 GB, float32).
 
 Classical v2 adds gray-world white balance, stronger colour-noise removal and suppression of false colour in the darkest areas. It costs 0.34 dB of PSNR on LOL, but removes the strong green cast that v1 produced on real dark phone photos (which the LOL images do not show).
 
